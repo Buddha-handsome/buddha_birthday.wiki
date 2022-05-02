@@ -28,3 +28,4 @@ import {  BrowserRouter as Router, Switch, Route} from "react-router-dom";
 ```
 * 주의할점 : Switch는 더이상 지원을 하지 않아서 Routes로 바뀌었다. 
 
+## state

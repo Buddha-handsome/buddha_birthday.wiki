@@ -1,5 +1,6 @@
 ## SpringBoot (properties vs yaml)
-### YAML이란
+<details>
+<summary> ### YAML이란</summary>
  - XML, C, 파이썬, 펄, RFC2822에서 정의된 e-mail 양식에서 개념을 얻어 만들어진 '사람이 쉽게 읽을 수 있는' 데이터 직렬화 양식.
 
  - YAML은 모든 데이터를 리스트, 해쉬, 스칼라 데이터의 조합으로 적절히 표현할 수 있다는 믿음을 가지고 만들어졌다.
@@ -33,3 +34,4 @@ my:
 
 
 출처: https://goddaehee.tistory.com/213 [갓대희의 작은공간]
+</details>
